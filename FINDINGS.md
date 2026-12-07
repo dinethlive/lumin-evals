@@ -2,39 +2,39 @@
 
 Every finding the audit has raised against the engine, by status. A finding is a place where the engine and the printed KP books disagreed, or where a rule shipped with no source behind it. "Through" names the research questions the finding raised or was closed by.
 
-## Open (12)
+## Open (9)
 
 | Id | Raised | Kind | Finding | Through |
 | --- | --- | --- | --- | --- |
-| F006 | 2026-08-13 | provenance | The engine cites two source trees and neither exists | Q015, Q018, Q019, Q045 |
-| F012 | 2026-08-13 | gap | The timing cascade advertises a Lagna tier it does not implement | Q002 |
-| F031 | 2026-08-18 | unsourced | Thirteen definitions of STRONG, five scales, one vocabulary, and KP has no number at all | Q012, Q014, Q017, Q023, Q030, Q031, Q041 |
-| F056 | 2026-08-22 | unsourced | The weather verdict's rain and drought house sets match no stated convention, and put the 6th on the dry side | Q018 |
-| F081 | 2026-09-13 | wrong-attribution | The combustion grades use a per-planet table where Reader 1 prints one flat three-band rule, and the two disagree on 2.58% of planet rows |  |
-| F083 | 2026-09-13 | provenance | BPHS 27.34-36's Chesta minimum, as transmitted, sits above Chesta bala's own maximum, so no chart can pass that gate |  |
-| F084 | 2026-09-14 | provenance | KP's aspect orb table and its moiety rule are the Tajik deeptamsa doctrine, and one of its seven values is probably a damaged digit |  |
+| F006 | 2026-08-13 | provenance | The engine cites two source trees and neither exists | Q015, Q018, Q019, Q045, Q051 |
+| F056 | 2026-08-22 | unsourced | The weather verdict's rain and drought house sets match no stated convention, and put the 6th on the dry side | Q018, Q050: Where, if anywhere, does KP literature give houses, signs, planets or sub lords for weather (rain, storms, heat), and which of the four weather tools' house sets does it support? |
+| F083 | 2026-09-13 | provenance | BPHS 27.34-36's Chesta minimum, as transmitted, sits above Chesta bala's own maximum, so no chart can pass that gate | Q048 |
+| F084 | 2026-09-14 | provenance | KP's aspect orb table and its moiety rule are the Tajik deeptamsa doctrine, and one of its seven values is probably a damaged digit | Q056 |
 | F166 | 2026-09-28 | provenance | The fruitful filter reads the Ruling Planets with no node rule, where the page that defines fruitful selection includes the nodes, and KSK's own Reader 6 rule (add the node) ships under the name "web-always-add" |  |
 | F232 | 2026-09-29 | gap | Which sunrise starts the day is a convention the engine chose without a source, and the Hindu alternatives sit 1 to 20 minutes from it, enough to change the day lord on 0.13% to 0.40% of births | Q044 |
-| F239 | 2026-09-29 | accuracy | JPL Horizons' apparent places of date carry the IERS celestial pole offsets and the engine's IAU 1976/1980 frame does not, a body-independent -0.066" to +0.123" in longitude that every Horizons oracle has been reading as the engine's own error |  |
-| F240 | 2026-09-29 | defect | One system's rule reaches another system's reading unlabelled, in fourteen places the BP029 layout review found |  |
-| F265 | 2026-11-26 | defect | Three engine routes keep their own ayanamsa list without kp_new, and kp-mcp offers kp_new on all of them, so a documented value comes back as a 400 |  |
+| F239 | 2026-09-29 | accuracy | JPL Horizons' apparent places of date carry the IERS celestial pole offsets and the engine's IAU 1976/1980 frame does not, a body-independent -0.066" to +0.123" in longitude that every Horizons oracle has been reading as the engine's own error | Q058 |
+| F269 | 2026-12-07 | defect | F267's sweep beyond the KP modules, four routes judge the running period at the server's wall clock, three read a caller's date in the server's zone, and kp-agent states today as the UTC day |  |
+| F270 | 2026-12-07 | defect | Wire sweep 2026-12-07 of kp-mcp against the engine and the closed findings: two compactors drop engine fields undeclared, a description names fields no response carries, retrograde "invalidation" and "cross-validation" wording survives, one legal tool has no disclaimer, and descriptions carry repo paths |  |
 
-## Partly fixed (10)
+## Partly fixed (13)
 
 | Id | Raised | Kind | Finding | Through |
 | --- | --- | --- | --- | --- |
 | F015 | 2026-08-13 | defect | The test suite mostly asserts that code ran, not that it is right | Q025 |
-| F051 | 2026-08-22 | unsourced | Two of fifteen saham formulas are attested, one of those disagrees with the engine, and Yasas admits its own substitution | Q022, Q031, Q034 |
+| F051 | 2026-08-22 | unsourced | Two of fifteen saham formulas are attested, one of those disagrees with the engine, and Yasas admits its own substitution | Q022, Q031, Q034, Q055 |
 | F077 | 2026-09-13 | provenance | Module headers mix printed and canon page numbers with no label, and one page number is wrong under both | Q040 |
-| F106 | 2026-09-27 | defect | get_subsub_boundary's twin-divergence index says HIGH for 82% of random charts and LOW for none, and carries no scoreProvenance |  |
-| F144 | 2026-09-27 | provenance | Seven of the sixteen yogas run on Q031's paraphrase where the Tajikanilakanthi states different conditions, and the two called undefined are defined there |  |
-| F146 | 2026-09-27 | unsourced | The year-lord aspect gate tests each candidate against the ascendant with its own full deeptamsa, a reading no source states, and a sign-only gate picks a different year lord on 44% of charts |  |
+| F106 | 2026-09-27 | defect | get_subsub_boundary's twin-divergence index says HIGH for 82% of random charts and LOW for none, and carries no scoreProvenance | Q057 |
+| F144 | 2026-09-27 | provenance | Seven of the sixteen yogas run on Q031's paraphrase where the Tajikanilakanthi states different conditions, and the two called undefined are defined there | Q059 |
+| F146 | 2026-09-27 | unsourced | The year-lord aspect gate tests each candidate against the ascendant with its own full deeptamsa, a reading no source states, and a sign-only gate picks a different year lord on 44% of charts | Q060 |
+| F240 | 2026-09-29 | defect | One system's rule reaches another system's reading unlabelled, in fourteen places the BP029 layout review found |  |
 | F242 | 2026-09-30 | gap | A saved chart keeps only an integer UTC offset, with no zone and no record of where the offset came from, so the charts F241 saved wrong cannot be told from the right ones and a seconds-bearing offset cannot be stored |  |
 | F243 | 2026-09-30 | defect | Through kp-mcp and kp-agent a model types the UTC offset, the tool description never says it must be the offset in force at the birth, its only example invites the winter figure for a summer birth, and no zone can be given instead |  |
 | F249 | 2026-10-09 | defect | Two tools take a moment that is not the birth in the field the schema calls the birth time, and the server tells the model to send the birth there |  |
 | F250 | 2026-10-09 | provenance | The horary withhold and its "fresh number" remedy ship as KSK's rule, citing a page that does not state it, and every spike horary reading repeated them as settled |  |
+| F266 | 2026-12-02 | provenance | Q040 follow-up for BP024's open items, audited 2026-12-02: the Sharma +1 offsets (F264) and `promoteForSpecial` (F125) were already closed, and the 6.52 Arudha clause is a reading to choose, not a defect |  |
+| F267 | 2026-12-07 | defect | The remainder of F259's class, period lists and running-dasha verdicts judged at the server's wall clock with no query date a caller can send |  |
 
-## Fixed (175)
+## Fixed (181)
 
 | Id | Raised | Kind | Finding | Through |
 | --- | --- | --- | --- | --- |
@@ -44,10 +44,11 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F004 | 2026-08-13 | defect | Transit star lord and sub lord have swapped roles in get_transit_analysis | Q001, Q007, Q017 |
 | F005 | 2026-08-13 | unsourced | Sade Sati intensity multipliers are unsourced and keyed to planet identity | Q012 |
 | F007 | 2026-08-13 | defect | Transit timing opens a window on star OR sub, where the corpus requires both | Q002, Q007, Q011 |
-| F008 | 2026-08-13 | gap | Lagna minute-prediction gates on the sub lord alone and never reads the star lord | Q003, Q011 |
+| F008 | 2026-08-13 | gap | Lagna minute-prediction gates on the sub lord alone and never reads the star lord | Q003, Q011, Q052 |
 | F009 | 2026-08-13 | defect | The weather compactor claimed any response with a top-level windows array, and reduced get_sade_sati_intensity to 19 characters |  |
 | F010 | 2026-08-13 | provenance | An electional event was named from a misread heading, so partnership meetings elected on scholarship-letter houses | Q006, Q022 |
 | F011 | 2026-08-13 | defect | A natal retrograde star lord was treated as denial, where KP treats it as delay | Q001, Q019 |
+| F012 | 2026-08-13 | gap | The timing cascade advertises a Lagna tier it does not implement | Q002 |
 | F013 | 2026-08-13 | gap | Triple confirmation checks star and sub but never the sign | Q002, Q003, Q011, Q019, Q020 |
 | F014 | 2026-08-13 | defect | The KP ayanamsa was 85 arcminutes wrong, so 78% of all sub lords were one position off | Q003, Q005, Q010, Q011, Q019, Q024 |
 | F016 | 2026-08-13 | defect | The litigation verdict computed the sixth house, printed it, and then left it out of the comparison | Q004, Q010, Q021 |
@@ -64,11 +65,12 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F027 | 2026-08-14 | defect | bunfig.toml set a 30s test timeout, bun test ignored it silently, and CI has been running at 5s |  |
 | F028 | 2026-08-14 | defect | The querent's horary number is computed, reported, and then discarded. It never reaches the chart. | Q016 |
 | F029 | 2026-08-17 | unsourced | The level weight table is declared 23 times, and the file that says it is the only one is wrong | Q012, Q013, Q015 |
-| F030 | 2026-08-18 | unsourced | The ruling-planet role ladder invents weights and silently picks one of three corpus orders | Q012, Q018 |
+| F030 | 2026-08-18 | unsourced | The ruling-planet role ladder invents weights and silently picks one of three corpus orders | Q012, Q018, Q050: Where, if anywhere, does KP literature give houses, signs, planets or sub lords for weather (rain, storms, heat), and which of the four weather tools' house sets does it support? |
+| F031 | 2026-08-18 | unsourced | Thirteen definitions of STRONG, five scales, one vocabulary, and KP has no number at all | Q012, Q014, Q017, Q023, Q030, Q031, Q041, Q051 |
 | F032 | 2026-08-18 | defect | The hospitalization house group carried the cure house and dropped the body | Q013, Q014, Q021 |
 | F033 | 2026-08-18 | provenance | A sign-occupancy panel and an uncodified transplant method were both tagged kp | Q013, Q015, Q017, Q018 |
 | F034 | 2026-08-18 | gap | The cure window timed a cure without ever asking whether there is one | Q013 |
-| F035 | 2026-08-19 | defect | The cuspal sub lord verdict was gated on dignity, retrogression and combustion, which KP discards by name | Q003, Q009, Q019, Q020, Q029 |
+| F035 | 2026-08-19 | defect | The cuspal sub lord verdict was gated on dignity, retrogression and combustion, which KP discards by name | Q003, Q009, Q019, Q020, Q029, Q049 |
 | F036 | 2026-08-21 | provenance | get_aspects_and_strength ships Parashari graha drishti and a Parashari strength score, tagged kp, in the foundation group | Q019 |
 | F037 | 2026-08-21 | provenance | The Four Step Theory was credited to Hariharan on four surfaces; it is Sunil Gondhalekar's | Q019, Q030 |
 | F038 | 2026-08-21 | defect | The MCP compactor deleted 92% of the promise response, including every reason for the verdict | Q019 |
@@ -86,7 +88,7 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F050 | 2026-08-22 | defect | Chara dasha runs zodiacally for every chart, and the karaka scheme calls a live dispute "the authentic method" | Q026, Q032 |
 | F052 | 2026-08-22 | defect | Parivartana is classified by the houses the planets occupy, where Phaladeepika classifies by the houses they own |  |
 | F053 | 2026-08-22 | defect | Graha yuddha names the winner by dignity and lower longitude, where Brihat Samhita names it by latitude |  |
-| F054 | 2026-08-22 | provenance | Kalsarpa ships as a Severe dosha with named remedies, and no classical text contains it | Q017 |
+| F054 | 2026-08-22 | provenance | Kalsarpa ships as a Severe dosha with named remedies, and no classical text contains it | Q017, Q054 |
 | F055 | 2026-08-22 | provenance | The weather family blends three traditions under one absent citation and ships all four tools tagged kp | Q018 |
 | F057 | 2026-08-28 | defect | The coverage ladder issued DENIED on an invented threshold, for a cuspal sub lord that does reach the required group | Q021 |
 | F058 | 2026-08-28 | defect | Business Start read two cusps and took the weaker, where KSK names the 7th cusp sub lord and the houses 2, 7 and 10 | Q021 |
@@ -109,8 +111,9 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F075 | 2026-09-12 | wrong-attribution | The paradigm panel read KP's definitions of house lord AND house placement and labelled them Parashari | Q030 |
 | F076 | 2026-09-12 | wrong-attribution | Ten non-KP modules judge houses by the Placidus bhava, and a kendra flips 27% of the time | Q037 |
 | F078 | 2026-09-13 | accuracy | The engine's Lahiri sits 14 to 15 arcseconds from Swiss Ephemeris's Lahiri, and had no external oracle until Spica arrived |  |
-| F079 | 2026-09-13 | accuracy | The eclipse screen misses every penumbral lunar eclipse (7 of 26 in 2000 to 2010) and passes one non-eclipse in 25 solar syzygies |  |
+| F079 | 2026-09-13 | accuracy | The eclipse screen misses every penumbral lunar eclipse (7 of 26 in 2000 to 2010) and passes one non-eclipse in 25 solar syzygies | Q049 |
 | F080 | 2026-09-13 | correctness | Ashtottari and Yogini start the wrong lord, carry no balance at birth, and hand the wall clock in as UTC |  |
+| F081 | 2026-09-13 | wrong-attribution | The combustion grades use a per-planet table where Reader 1 prints one flat three-band rule, and the two disagree on 2.58% of planet rows |  |
 | F082 | 2026-09-13 | wrong-attribution | get_mantra_recommendation names three loci and none carries a mantra rule, while the page that does discuss propitiation refuses it |  |
 | F085 | 2026-09-14 | provenance | The varshaphala year lord is the annual lagna lord taken unconditionally, and only the file header claims otherwise | Q034 |
 | F086 | 2026-09-14 | provenance | Patyayini was never blocked on panchavargeeya bala, and four documents said it was | Q035, Q036 |
@@ -128,7 +131,7 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F099 | 2026-09-27 | provenance | F037's Four Step attribution came back on seven surfaces, and one of them says F037 corrected it the other way |  |
 | F100 | 2026-09-27 | defect | get_rp_interval cannot receive a place or a UTC offset, so every MCP call computes the Ascendant lords for Chennai and reads the times as UTC |  |
 | F101 | 2026-09-27 | defect | get_ruling_planets promises six named fields, three of which the default response never contains, and a gating claim KP does not make |  |
-| F102 | 2026-09-27 | defect | Fruitful significators are filtered through the Ruling Planets of the BIRTH moment, where KSK takes the Ruling Planets of the moment of judgement |  |
+| F102 | 2026-09-27 | defect | Fruitful significators are filtered through the Ruling Planets of the BIRTH moment, where KSK takes the Ruling Planets of the moment of judgement | Q052 |
 | F103 | 2026-09-27 | defect | F028 did not reach get_horary_advanced or get_horary_serial; both still cast the Ascendant from the clock and ignore the querent's number |  |
 | F104 | 2026-09-27 | unsourced | The khullar frame is Lahiri minus 3′ with no source, and sits 2.4′ to 2.8′ below the formula research attributes to Khullar, enough to flip a quarter of sub-sub lords |  |
 | F105 | 2026-09-27 | defect | get_boundary_warnings finds the boundary by stepping 18″ at a time, so its distance and boundary longitude are up to 18″ off, and its "1 Kala = 6′" is not the corpus's kala | Q026 |
@@ -186,7 +189,7 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F220 | 2026-09-28 | defect | run_triple_dasha_consensus reads Yogini and Chara at query_date but ranks its Vimshottari windows from the wall clock, so a query date away from today compares two dates' worth of periods |  |
 | F221 | 2026-09-29 | accuracy | Delta T sat up to 6.3 s off JPL Horizons before 1972 and jumped 52 s on 1 January 2031, so from a clock time the Moon was up to 45.6″ off JPL while the TT oracle stayed green |  |
 | F222 | 2026-09-29 | accuracy | The six sky-event figures kp-landing published were measured before F071's fix and compared each event with a perfect 0° or 180° the sky does not reach at the published minute |  |
-| F226 | 2026-09-29 | accuracy | Sidereal time read the birth clock (UTC) as UT1, so every cusp sat up to 0.9 s of Earth rotation off, 9.3″ of sidereal time and 35″ on the Ascendant, and 5.9% of charts carried a different cuspal sub-sub lord |  |
+| F226 | 2026-09-29 | accuracy | Sidereal time read the birth clock (UTC) as UT1, so every cusp sat up to 0.9 s of Earth rotation off, 9.3″ of sidereal time and 35″ on the Ascendant, and 5.9% of charts carried a different cuspal sub-sub lord | Q058 |
 | F231 | 2026-09-29 | accuracy | Sunrise, sunset and solar noon had no outside oracle; against JPL Horizons, Skyfield and USNO at 864 events 1900..2050 they meet the engine's own convention to 0.065 s (0.024 s with the pole), and the conventions around it sit 1 to 10 s away | Q044 |
 | F234 | 2026-09-29 | accuracy | New and full moons were solved to a one-minute bracket (21 s off JPL), and eclipse-impact stopped its syzygy search 0.05 degrees early (6.6 minutes off) |  |
 | F235 | 2026-09-29 | accuracy | Equinoxes, solstices and the Sun's sidereal ingresses were solved to a one-minute bracket (23.5 s off JPL, where the Sun allows 3.5 s) |  |
@@ -211,10 +214,13 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | F260 | 2026-10-30 | defect | find_event_timing_v2 ran the transit hierarchy for candidatePeriods[0] from its start, so a chart whose highest-ranked period had already ended narrowed to a date in the past, and three notes still said the list was cut to ten | Q047 |
 | F261 | 2026-10-30 | defect | find_event_timing_v2's transit hierarchy is not bounded by the dasha period it was run for, so the narrowed window can fall years after that period ends | Q047 |
 | F262 | 2026-11-04 | defect | find_birth_time scanned from midnight in the server's time zone, parsed naive times in it, and subtracted the query offset from values that were already instants |  |
-| F263 | 2026-11-21 | defect | The four transit timers, the cure window and the weather cadence read a date without a zone in the server's time zone, and seven routes pick the event from the dasha running at the wall clock while judging another moment |  |
+| F263 | 2026-11-21 | defect | The four transit timers, the cure window and the weather cadence read a date without a zone in the server's time zone, and seven routes pick the event from the dasha running at the wall clock while judging another moment | Q052 |
 | F264 | 2026-11-21 | provenance | Five Parashari citations still stated the Sharma chapter offset as +1 past Santhanam ch. 26, where Q040 read +2, and two of them printed a wrong Sharma chapter on the wire |  |
+| F265 | 2026-11-26 | defect | Three engine routes keep their own ayanamsa list without kp_new, and kp-mcp offers kp_new on all of them, so a documented value comes back as a 400 |  |
+| F268 | 2026-12-07 | accuracy | Reader 3's printed 1922 chart (canon pp.393-394) sits up to 17.9 arcminutes from the engine, and the engine is the one that agrees with JPL Horizons to 0.1 arcsecond; the print is not explained by the engine, by Mercury's motion or by the node |  |
+| F271 | 2026-12-07 | defect | Fuzz of the 2026-12-07 branches: the Lagna tier and the Reader 1 bands held, and the career route's new query_date answers 500 outside the dasha tree and lists a period that ends exactly at the query date |  |
 
-## Research questions (47)
+## Research questions (60)
 
 | Id | Status | Question |
 | --- | --- | --- |
@@ -265,3 +271,16 @@ Every finding the audit has raised against the engine, by status. A finding is a
 | Q045 | open | When the Moon does not reflect a horary question, does KSK withhold the judgement, and does he ask for a fresh number? |
 | Q046 | open | Which lagnas have a yoga karaka in BPHS, which planet does each name, and what do the "partial" yoga karakas rest on? |
 | Q047 | open | Does a KP transit window have to fall inside the dasha period it times, and at which dasha level is the Saturn, Jupiter, Sun, Moon narrowing run? |
+| Q048 | open | Is BPHS 27.34-36's Chesta minimum (112 / 100 / 67) a transposed column, and what do the Sanskrit and the commentators print for each component? |
+| Q049 | open | Does the KP rule the eclipse tools implement count a penumbral lunar eclipse as an eclipse? |
+| Q050: Where, if anywhere, does KP literature give houses, signs, planets or sub lords for weather (rain, storms, heat), and which of the four weather tools' house sets does it support? | open |  |
+| Q051 | open | What does the KP canon state for three places where the code and its own note disagree: transit Rule 4 (Moon star or sub lord), the rp-consensus WEAK test, and a natal Saturn or Jupiter retrograde in speculation? |
+| Q052 | open | When KP times an event by the transit of the Lagna, is the Lagna read for the birth place or the place where the native is, and are the ruling planets that pick the fruitful significators those of the moment of judgement or of the birth chart? |
+| Q053 | open | What does KSK do with a horary number outside 1 to 249, and should the engine refuse it? |
+| Q054 | open | Where do the Kalsarpa (Kala Sarpa) and Pitra dosha rules come from, and what do the earliest attributable sources state? |
+| Q055 | open | On which chart do the Tajika texts cast and judge the sahams: the annual chart, the natal chart, or both? |
+| Q056 | open | What orb does KSK give Mercury in the Reader 6 aspect table, and is that table KP's own? |
+| Q057 | open | Does any KP source say how near a sub or sub-sub edge a position may sit before a birth-time error changes the reading? |
+| Q058 | open | Which celestial pole correction does JPL Horizons apply, and which frame should a sidereal engine's accuracy claim be stated against? |
+| Q059 | open | What does Balabhadra's Hāyanaratna ch. 3 state for the sixteen Tājika yogas, the sixteen kambula grades, "reduced in brightness", and the Tājika friendship scheme? |
+| Q060 | open | How do the Tajika texts test "aspects the annual lagna" when choosing the year lord, and may the Moon be the year lord? |

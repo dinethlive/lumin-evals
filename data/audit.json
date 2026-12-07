@@ -61,7 +61,8 @@
         "Q015",
         "Q018",
         "Q019",
-        "Q045"
+        "Q045",
+        "Q051"
       ]
     },
     {
@@ -84,7 +85,8 @@
       "raised": "2026-08-13",
       "questions": [
         "Q003",
-        "Q011"
+        "Q011",
+        "Q052"
       ]
     },
     {
@@ -121,7 +123,7 @@
       "id": "F012",
       "title": "The timing cascade advertises a Lagna tier it does not implement",
       "kind": "gap",
-      "status": "open",
+      "status": "fixed",
       "raised": "2026-08-13",
       "questions": [
         "Q002"
@@ -316,14 +318,15 @@
       "raised": "2026-08-18",
       "questions": [
         "Q012",
-        "Q018"
+        "Q018",
+        "Q050: Where, if anywhere, does KP literature give houses, signs, planets or sub lords for weather (rain, storms, heat), and which of the four weather tools' house sets does it support?"
       ]
     },
     {
       "id": "F031",
       "title": "Thirteen definitions of STRONG, five scales, one vocabulary, and KP has no number at all",
       "kind": "unsourced",
-      "status": "open",
+      "status": "fixed",
       "raised": "2026-08-18",
       "questions": [
         "Q012",
@@ -332,7 +335,8 @@
         "Q023",
         "Q030",
         "Q031",
-        "Q041"
+        "Q041",
+        "Q051"
       ]
     },
     {
@@ -381,7 +385,8 @@
         "Q009",
         "Q019",
         "Q020",
-        "Q029"
+        "Q029",
+        "Q049"
       ]
     },
     {
@@ -552,7 +557,8 @@
       "questions": [
         "Q022",
         "Q031",
-        "Q034"
+        "Q034",
+        "Q055"
       ]
     },
     {
@@ -578,7 +584,8 @@
       "status": "fixed",
       "raised": "2026-08-22",
       "questions": [
-        "Q017"
+        "Q017",
+        "Q054"
       ]
     },
     {
@@ -598,7 +605,8 @@
       "status": "open",
       "raised": "2026-08-22",
       "questions": [
-        "Q018"
+        "Q018",
+        "Q050: Where, if anywhere, does KP literature give houses, signs, planets or sub lords for weather (rain, storms, heat), and which of the four weather tools' house sets does it support?"
       ]
     },
     {
@@ -819,7 +827,9 @@
       "kind": "accuracy",
       "status": "fixed",
       "raised": "2026-09-13",
-      "questions": []
+      "questions": [
+        "Q049"
+      ]
     },
     {
       "id": "F080",
@@ -833,7 +843,7 @@
       "id": "F081",
       "title": "The combustion grades use a per-planet table where Reader 1 prints one flat three-band rule, and the two disagree on 2.58% of planet rows",
       "kind": "wrong-attribution",
-      "status": "open",
+      "status": "fixed",
       "raised": "2026-09-13",
       "questions": []
     },
@@ -851,7 +861,9 @@
       "kind": "provenance",
       "status": "open",
       "raised": "2026-09-13",
-      "questions": []
+      "questions": [
+        "Q048"
+      ]
     },
     {
       "id": "F084",
@@ -859,7 +871,9 @@
       "kind": "provenance",
       "status": "open",
       "raised": "2026-09-14",
-      "questions": []
+      "questions": [
+        "Q056"
+      ]
     },
     {
       "id": "F085",
@@ -1004,7 +1018,9 @@
       "kind": "defect",
       "status": "fixed",
       "raised": "2026-09-27",
-      "questions": []
+      "questions": [
+        "Q052"
+      ]
     },
     {
       "id": "F103",
@@ -1038,7 +1054,9 @@
       "kind": "defect",
       "status": "partly-fixed",
       "raised": "2026-09-27",
-      "questions": []
+      "questions": [
+        "Q057"
+      ]
     },
     {
       "id": "F110",
@@ -1288,7 +1306,9 @@
       "kind": "provenance",
       "status": "partly-fixed",
       "raised": "2026-09-27",
-      "questions": []
+      "questions": [
+        "Q059"
+      ]
     },
     {
       "id": "F145",
@@ -1304,7 +1324,9 @@
       "kind": "unsourced",
       "status": "partly-fixed",
       "raised": "2026-09-27",
-      "questions": []
+      "questions": [
+        "Q060"
+      ]
     },
     {
       "id": "F147",
@@ -1524,7 +1546,9 @@
       "kind": "accuracy",
       "status": "fixed",
       "raised": "2026-09-29",
-      "questions": []
+      "questions": [
+        "Q058"
+      ]
     },
     {
       "id": "F231",
@@ -1592,13 +1616,15 @@
       "kind": "accuracy",
       "status": "open",
       "raised": "2026-09-29",
-      "questions": []
+      "questions": [
+        "Q058"
+      ]
     },
     {
       "id": "F240",
       "title": "One system's rule reaches another system's reading unlabelled, in fourteen places the BP029 layout review found",
       "kind": "defect",
-      "status": "open",
+      "status": "partly-fixed",
       "raised": "2026-09-29",
       "questions": []
     },
@@ -1788,7 +1814,9 @@
       "kind": "defect",
       "status": "fixed",
       "raised": "2026-11-21",
-      "questions": []
+      "questions": [
+        "Q052"
+      ]
     },
     {
       "id": "F264",
@@ -1802,8 +1830,56 @@
       "id": "F265",
       "title": "Three engine routes keep their own ayanamsa list without kp_new, and kp-mcp offers kp_new on all of them, so a documented value comes back as a 400",
       "kind": "defect",
-      "status": "open",
+      "status": "fixed",
       "raised": "2026-11-26",
+      "questions": []
+    },
+    {
+      "id": "F266",
+      "title": "Q040 follow-up for BP024's open items, audited 2026-12-02: the Sharma +1 offsets (F264) and `promoteForSpecial` (F125) were already closed, and the 6.52 Arudha clause is a reading to choose, not a defect",
+      "kind": "provenance",
+      "status": "partly-fixed",
+      "raised": "2026-12-02",
+      "questions": []
+    },
+    {
+      "id": "F267",
+      "title": "The remainder of F259's class, period lists and running-dasha verdicts judged at the server's wall clock with no query date a caller can send",
+      "kind": "defect",
+      "status": "partly-fixed",
+      "raised": "2026-12-07",
+      "questions": []
+    },
+    {
+      "id": "F268",
+      "title": "Reader 3's printed 1922 chart (canon pp.393-394) sits up to 17.9 arcminutes from the engine, and the engine is the one that agrees with JPL Horizons to 0.1 arcsecond; the print is not explained by the engine, by Mercury's motion or by the node",
+      "kind": "accuracy",
+      "status": "fixed",
+      "raised": "2026-12-07",
+      "questions": []
+    },
+    {
+      "id": "F269",
+      "title": "F267's sweep beyond the KP modules, four routes judge the running period at the server's wall clock, three read a caller's date in the server's zone, and kp-agent states today as the UTC day",
+      "kind": "defect",
+      "status": "open",
+      "raised": "2026-12-07",
+      "questions": []
+    },
+    {
+      "id": "F270",
+      "title": "Wire sweep 2026-12-07 of kp-mcp against the engine and the closed findings: two compactors drop engine fields undeclared, a description names fields no response carries, retrograde \"invalidation\" and \"cross-validation\" wording survives, one legal tool has no disclaimer, and descriptions carry repo paths",
+      "kind": "defect",
+      "status": "open",
+      "raised": "2026-12-07",
+      "questions": []
+    },
+    {
+      "id": "F271",
+      "title": "Fuzz of the 2026-12-07 branches: the Lagna tier and the Reader 1 bands held, and the career route's new query_date answers 500 outside the dasha tree and lists a period that ends exactly at the query date",
+      "kind": "defect",
+      "status": "fixed",
+      "raised": "2026-12-07",
       "questions": []
     }
   ],
@@ -2041,6 +2117,71 @@
     {
       "id": "Q047",
       "title": "Does a KP transit window have to fall inside the dasha period it times, and at which dasha level is the Saturn, Jupiter, Sun, Moon narrowing run?",
+      "status": "open"
+    },
+    {
+      "id": "Q048",
+      "title": "Is BPHS 27.34-36's Chesta minimum (112 / 100 / 67) a transposed column, and what do the Sanskrit and the commentators print for each component?",
+      "status": "open"
+    },
+    {
+      "id": "Q049",
+      "title": "Does the KP rule the eclipse tools implement count a penumbral lunar eclipse as an eclipse?",
+      "status": "open"
+    },
+    {
+      "id": "Q050: Where, if anywhere, does KP literature give houses, signs, planets or sub lords for weather (rain, storms, heat), and which of the four weather tools' house sets does it support?",
+      "title": "",
+      "status": "open"
+    },
+    {
+      "id": "Q051",
+      "title": "What does the KP canon state for three places where the code and its own note disagree: transit Rule 4 (Moon star or sub lord), the rp-consensus WEAK test, and a natal Saturn or Jupiter retrograde in speculation?",
+      "status": "open"
+    },
+    {
+      "id": "Q052",
+      "title": "When KP times an event by the transit of the Lagna, is the Lagna read for the birth place or the place where the native is, and are the ruling planets that pick the fruitful significators those of the moment of judgement or of the birth chart?",
+      "status": "open"
+    },
+    {
+      "id": "Q053",
+      "title": "What does KSK do with a horary number outside 1 to 249, and should the engine refuse it?",
+      "status": "open"
+    },
+    {
+      "id": "Q054",
+      "title": "Where do the Kalsarpa (Kala Sarpa) and Pitra dosha rules come from, and what do the earliest attributable sources state?",
+      "status": "open"
+    },
+    {
+      "id": "Q055",
+      "title": "On which chart do the Tajika texts cast and judge the sahams: the annual chart, the natal chart, or both?",
+      "status": "open"
+    },
+    {
+      "id": "Q056",
+      "title": "What orb does KSK give Mercury in the Reader 6 aspect table, and is that table KP's own?",
+      "status": "open"
+    },
+    {
+      "id": "Q057",
+      "title": "Does any KP source say how near a sub or sub-sub edge a position may sit before a birth-time error changes the reading?",
+      "status": "open"
+    },
+    {
+      "id": "Q058",
+      "title": "Which celestial pole correction does JPL Horizons apply, and which frame should a sidereal engine's accuracy claim be stated against?",
+      "status": "open"
+    },
+    {
+      "id": "Q059",
+      "title": "What does Balabhadra's Hāyanaratna ch. 3 state for the sixteen Tājika yogas, the sixteen kambula grades, \"reduced in brightness\", and the Tājika friendship scheme?",
+      "status": "open"
+    },
+    {
+      "id": "Q060",
+      "title": "How do the Tajika texts test \"aspects the annual lagna\" when choosing the year lord, and may the Moon be the year lord?",
       "status": "open"
     }
   ]

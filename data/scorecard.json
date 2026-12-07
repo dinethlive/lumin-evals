@@ -1,5 +1,5 @@
 {
-  "exportedOn": "2026-11-26",
+  "exportedOn": "2026-12-07",
   "site": "https://lumin.guru/benchmarks",
   "layers": [
     {
@@ -136,21 +136,21 @@
   },
   "placidusWorstErrorArcsec": 0.16,
   "findings": {
-    "total": 197,
-    "fixed": 175,
-    "partlyFixed": 10,
-    "open": 12
+    "total": 203,
+    "fixed": 181,
+    "partlyFixed": 13,
+    "open": 9
   },
   "research": {
-    "questions": 47,
+    "questions": 60,
     "answered": 43,
-    "keywords": 1414,
-    "reports": 56,
-    "reportWords": 234638
+    "keywords": 1796,
+    "reports": 80,
+    "reportWords": 322965
   },
   "corpusPages": 5045,
   "tests": {
-    "files": 311,
-    "count": 4658
+    "files": 338,
+    "count": 4909
   }
 }
